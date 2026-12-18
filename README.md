@@ -1,16 +1,18 @@
 # 💼 Expense Management and Reimbursement Platform
 
-[https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white]
-[https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white]
-[https://img.shields.io/badge/Server-Core%20Java%20HttpServer-1f425f]
-[https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white]
-[https://img.shields.io/badge/Persistence-JDBC-4c1?logo=databricks&logoColor=white]
-[https://img.shields.io/badge/JSON-Jackson-000000?logo=json&logoColor=white]
-[https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white]
-[https://img.shields.io/badge/Password%20Hashing-BCrypt-2E7D32]
-[https://img.shields.io/badge/Logging-SLF4J%20%2B%20Logback-555555]
-[https://img.shields.io/badge/Testing-JUnit%205-25A162?logo=junit5&logoColor=white]
-[https://img.shields.io/badge/Architecture-Layered%20Monolith-3A6EA5]
+<p>
+  <img src="https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Build-Maven-C71A36?logo=apachemaven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/Server-Core%20Java%20HttpServer-1f425f" alt="HttpServer" />
+  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Persistence-JDBC-4c1?logo=databricks&logoColor=white" alt="JDBC" />
+  <img src="https://img.shields.io/badge/JSON-Jackson-000000?logo=json&logoColor=white" alt="Jackson" />
+  <img src="https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Password%20Hashing-BCrypt-2E7D32" alt="BCrypt" />
+  <img src="https://img.shields.io/badge/Logging-SLF4J%20%2B%20Logback-555555" alt="SLF4J + Logback" />
+  <img src="https://img.shields.io/badge/Testing-JUnit%205-25A162?logo=junit5&logoColor=white" alt="JUnit 5" />
+  <img src="https://img.shields.io/badge/Architecture-Layered%20Monolith-3A6EA5" alt="Layered Monolith" />
+</p>
 
 A complete end-to-end **Expense Management and Reimbursement Platform** built using **Core Java 21**, Java's built-in `HttpServer`, raw **JDBC + MySQL**, **JWT + BCrypt** security, **multithreaded background processing**, and **structured MDC request logging** — with **zero Spring Boot or Hibernate**.
 
