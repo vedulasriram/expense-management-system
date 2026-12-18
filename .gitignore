@@ -1,0 +1,15 @@
+# Compiled build output
+target/
+
+# Secrets & local configs (NEVER commit real passwords!)
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+
+# Uploaded receipt files
+receipt_storage/
+
+# Eclipse IDE files
+.classpath
+.project
+.settings/
+*.log
